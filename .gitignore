@@ -1,0 +1,8 @@
+docker-files/volume/
+docker-files/notebooks/
+# Ignore datasets and generated files
+*.csv
+*.parquet
+*.log
+__pycache__/
+*.pkl
